@@ -26,7 +26,7 @@ Repository = "https://github.com/timonrieger/air-nomad-society"
 [dependency-groups]
 dev = [
     "pytest>=9.0.0,<10.0.0",
-    "ty>=0.0.55,<0.0.56",
+    "ty>=0.0.112,<0.0.113",
     "uvicorn>=0.54.0,<0.55.0",
 ]
 
