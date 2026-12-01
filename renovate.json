@@ -19,8 +19,9 @@
       "groupName": "python prod dependencies"
     },
     {
-      "description": "The web package is a prerendered app so dependencies vs devDependencies carries no runtime meaning",
+      "description": "The web package is a prerendered app so dependencies vs devDependencies carries no runtime meaning; majors stay one PR per package so one breaking major can't block the rest",
       "matchManagers": ["npm"],
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
       "groupName": "frontend dependencies"
     },
     {
@@ -35,9 +36,9 @@
       "groupName": "biome"
     },
     {
-      "description": "Keep ty pins in sync: dependency-groups + hook rev",
-      "matchPackageNames": ["ty", "astral-sh/ty-pre-commit"],
-      "groupName": "ty"
+      "description": "Stay on Python 3.14 until 3.15 is a planned upgrade; 3.14 patch releases still come through",
+      "matchPackageNames": ["python"],
+      "allowedVersions": "<3.15"
     }
   ]
 }
