@@ -65,13 +65,8 @@ repos:
       - id: markdownlint
         args: [--fix, --disable, MD013] # ignore line length
 
-  # ty comes from packages/app/uv.lock, so the hook, CI and the editor share one pin
-  - repo: local
+  - repo: https://github.com/astral-sh/ty-pre-commit
+    rev: d417594e79e318c91a554e907f6dafdbea7e3268  # frozen: v0.0.112
     hooks:
       - id: ty
-        name: ty
-        language: system
-        entry: bash -c 'cd packages/app && uv run --no-sync ty check'
-        types_or: [python, pyi]
-        files: ^packages/app/
-        pass_filenames: false
+        args: [--project, packages/app]
