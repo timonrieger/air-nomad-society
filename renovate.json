@@ -37,7 +37,7 @@
     },
     {
       "description": "Stay on Python 3.14 until 3.15 is a planned upgrade; 3.14 patch releases still come through",
-      "matchPackageNames": ["python"],
+      "matchDepNames": ["python"],
       "allowedVersions": "<3.15"
     }
   ]
