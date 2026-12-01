@@ -9,7 +9,7 @@ experimental = true # required for [deps]
 [tools]
 pnpm = "11.28.9"
 python = "3.14.10"
-uv = "0.13.6"
+uv = "0.13.10"
 
 [tasks.install]
 depends = ["//packages/app:install", "//packages/web:install"]
