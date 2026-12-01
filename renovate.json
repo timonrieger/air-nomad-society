@@ -38,6 +38,11 @@
       "description": "Keep ty pins in sync: dependency-groups + hook rev",
       "matchPackageNames": ["ty", "astral-sh/ty-pre-commit"],
       "groupName": "ty"
+    },
+    {
+      "description": "Stay on Python 3.14 until 3.15 is a planned upgrade; 3.14 patch releases still come through",
+      "matchPackageNames": ["python"],
+      "allowedVersions": "<3.15"
     }
   ]
 }
