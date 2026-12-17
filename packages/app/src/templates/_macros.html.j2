@@ -3,6 +3,24 @@
 <a href="{{ href }}" style="display: inline-block; background-color: {{ t.accent }}; color: #ffffff; text-decoration: none; font-family: {{ t.font }}; font-weight: 600; font-size: 16px; line-height: 24px; padding: 10px 28px; border-radius: 8px;">{{ label }}</a>
 {%- endmacro %}
 
+{# Opts the email into dark mode with our own palette, so clients don't recolour it themselves. #}
+{% macro color_scheme() -%}
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<style>
+  :root { color-scheme: light dark; supported-color-schemes: light dark; }
+  @media (prefers-color-scheme: dark) {
+    .bg { background-color: {{ t.gray_950 }} !important; }
+    .card { background-color: {{ t.gray_800 }} !important; }
+    .fg { color: {{ t.gray_100 }} !important; }
+    .muted { color: {{ t.gray_400 }} !important; }
+    .accent { color: {{ t.accent_bright }} !important; }
+    .badge { background-color: {{ t.gray_950 }} !important; border-color: {{ t.gray_500 }} !important; color: {{ t.gray_100 }} !important; }
+    .rule { border-color: {{ t.gray_800 }} !important; }
+  }
+</style>
+{%- endmacro %}
+
 {% macro eyebrow() -%}
-<p style="margin: 0 0 24px; font-family: {{ t.font }}; font-size: 14px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: {{ t.accent }};">Air Nomad Society</p>
+<p class="accent" style="margin: 0 0 24px; font-family: {{ t.font }}; font-size: 14px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: {{ t.accent }};">Air Nomad Society</p>
 {%- endmacro %}
