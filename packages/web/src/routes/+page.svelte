@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { fetchDeals, type WallDeal } from '$lib/api';
+	import { fetchDeals, type WallDeal } from '#lib/api.js';
 
 	let deals = $state<WallDeal[]>([]);
 
