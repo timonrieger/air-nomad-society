@@ -1,5 +1,5 @@
 <script lang="ts">
-	import TokenAction from '$lib/components/TokenAction.svelte';
+	import TokenAction from '#lib/components/TokenAction.svelte';
 </script>
 
 <svelte:head>

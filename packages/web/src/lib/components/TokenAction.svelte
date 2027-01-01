@@ -1,8 +1,8 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import { onMount, untrack } from 'svelte';
-	import { fetchUnsubscribeTarget, tokenAction, tokenFromUrl, UNREACHABLE } from '$lib/api';
-	import Loader from '$lib/components/Loader.svelte';
+	import { fetchUnsubscribeTarget, tokenAction, tokenFromUrl, UNREACHABLE } from '#lib/api.js';
+	import Loader from '#lib/components/Loader.svelte';
 
 	let {
 		endpoint,

@@ -1,6 +1,5 @@
 <script lang="ts">
 	import { onMount, tick } from 'svelte';
-	import { browser } from '$app/environment';
 	import {
 		type Cadence,
 		fetchRefData,
@@ -9,10 +8,11 @@
 		saveSubscription,
 		tokenFromUrl,
 		UNREACHABLE
-	} from '$lib/api';
-	import Field from '$lib/components/Field.svelte';
-	import Loader from '$lib/components/Loader.svelte';
-	import SelectMenu from '$lib/components/SelectMenu.svelte';
+	} from '#lib/api.js';
+	import Field from '#lib/components/Field.svelte';
+	import Loader from '#lib/components/Loader.svelte';
+	import SelectMenu from '#lib/components/SelectMenu.svelte';
+	import { browser } from '$app/env';
 
 	let refdata = $state<RefData | null>(null);
 	// Read the token during hydration (never at prerender time) so the
