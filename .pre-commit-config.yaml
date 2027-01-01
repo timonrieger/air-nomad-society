@@ -11,10 +11,10 @@ repos:
       - id: end-of-file-fixer
 
   - repo: https://github.com/biomejs/pre-commit
-    rev: 53e7cebd064fffb1ad6fe11d5309e5348017ae32  # frozen: v2.6.9
+    rev: 99de4085d81af3a663961cefebca004b631fcb10  # frozen: v2.6.12
     hooks:
       - id: biome-check
-        additional_dependencies: ["@biomejs/biome@2.6.9"]
+        additional_dependencies: ["@biomejs/biome@2.6.12"]
         files: ^packages/web/
 
   - repo: local
