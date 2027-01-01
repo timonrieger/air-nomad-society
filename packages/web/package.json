@@ -13,13 +13,14 @@
 		"@biomejs/biome": "2.6.12",
 		"@sveltejs/adapter-auto": "7.0.1",
 		"@sveltejs/kit": "^2.70.3",
+		"@sveltejs/ts-content-mapper": "0.2.2",
 		"@sveltejs/vite-plugin-svelte": "7.4.0",
 		"@tailwindcss/vite": "4.3.5",
 		"@types/node": "26.6.12",
 		"svelte": "5.63.0",
 		"svelte-check": "4.8.2",
 		"tailwindcss": "4.3.5",
-		"typescript": "6.0.3",
+		"typescript": "7.1.2",
 		"vite": "8.4.6"
 	},
 	"dependencies": {
